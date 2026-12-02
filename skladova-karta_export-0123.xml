@@ -340,6 +340,9 @@
 <dodaciLhuta/>
 <!--  Umožnit prodej na kase (logická hodnota) -  -->
 <prodejKasa>true</prodejKasa>
+<!--  Typ platby EET 
+      Platby kupony, dárkové poukazy, karty, vouchery atd. - eetTypPlatby.poukaz  -->
+<eetTypPlatbyK/>
 <!--  Kód je generovaný (logická hodnota) -  -->
 <kodGenerated>false</kodGenerated>
 <!--  Datum vytvoření (datum a čas) -  -->
@@ -769,6 +772,7 @@
 <techParam/>
 <dodaciLhuta/>
 <prodejKasa>true</prodejKasa>
+<eetTypPlatbyK/>
 <kodGenerated>false</kodGenerated>
 <createdDate>2025-06-21T06:30:05.373+02:00</createdDate>
 <skupZboz evidencePath="skupina-zbozi" showAs="ZBOŽÍ: Zboží" ref="/v2/c/tradehunters__s_r_o_1/skupina-zbozi/1.xml">code:ZBOŽÍ</skupZboz>
@@ -992,13 +996,13 @@
 </skladova-karta>
 <skladova-karta>
 <id>ws:38f7216a-9fd4-4847-8d5c-1f951c1d63fd:91601</id>
-<lastUpdate>2026-09-16T09:48:47.919+02:00</lastUpdate>
+<lastUpdate>2026-12-01T09:21:32.501+01:00</lastUpdate>
 <prumCenaTuz>663.75</prumCenaTuz>
 <prumCenaMen>663.75</prumCenaMen>
-<stavMJ>120.0</stavMJ>
-<stavTuz>79650.0</stavTuz>
-<stavMen>79650.0</stavMen>
-<datPosl>2026-09-16</datPosl>
+<stavMJ>119.0</stavMJ>
+<stavTuz>78986.25</stavTuz>
+<stavMen>78986.25</stavMen>
+<datPosl>2026-12-01</datPosl>
 <pocatMJ>139.0</pocatMJ>
 <pocatTuz>92261.25</pocatTuz>
 <pocatMen>92261.25</pocatMen>
@@ -1026,8 +1030,8 @@
 <cenPopisC/>
 <cenPoznam/>
 <pozadavkyMj>0.0</pozadavkyMj>
-<stavMjSPozadavky>120.0</stavMjSPozadavky>
-<dostupMj>120.0</dostupMj>
+<stavMjSPozadavky>119.0</stavMjSPozadavky>
+<dostupMj>119.0</dostupMj>
 <ucetObdobi evidencePath="ucetni-obdobi" showAs="2026" ref="/v2/c/tradehunters__s_r_o_1/ucetni-obdobi/4.xml">
 <ucetni-obdobi>
 <id>ws:38f7216a-9fd4-4847-8d5c-1f951c1d63fd:4</id>
@@ -1138,6 +1142,7 @@
 <techParam/>
 <dodaciLhuta/>
 <prodejKasa>true</prodejKasa>
+<eetTypPlatbyK/>
 <kodGenerated>false</kodGenerated>
 <createdDate>2025-06-21T06:30:05.369+02:00</createdDate>
 <skupZboz evidencePath="skupina-zbozi" showAs="ZBOŽÍ: Zboží" ref="/v2/c/tradehunters__s_r_o_1/skupina-zbozi/1.xml">code:ZBOŽÍ</skupZboz>
@@ -1507,6 +1512,7 @@
 <techParam/>
 <dodaciLhuta/>
 <prodejKasa>true</prodejKasa>
+<eetTypPlatbyK/>
 <kodGenerated>false</kodGenerated>
 <createdDate>2025-06-21T06:30:05.372+02:00</createdDate>
 <skupZboz evidencePath="skupina-zbozi" showAs="ZBOŽÍ: Zboží" ref="/v2/c/tradehunters__s_r_o_1/skupina-zbozi/1.xml">code:ZBOŽÍ</skupZboz>
@@ -1730,13 +1736,13 @@
 </skladova-karta>
 <skladova-karta>
 <id>ws:38f7216a-9fd4-4847-8d5c-1f951c1d63fd:91599</id>
-<lastUpdate>2026-11-20T06:20:38.570+01:00</lastUpdate>
+<lastUpdate>2026-11-26T08:22:05.240+01:00</lastUpdate>
 <prumCenaTuz>704.38</prumCenaTuz>
 <prumCenaMen>704.38</prumCenaMen>
-<stavMJ>51.0</stavMJ>
-<stavTuz>35923.38</stavTuz>
-<stavMen>35923.38</stavMen>
-<datPosl>2026-11-20</datPosl>
+<stavMJ>50.0</stavMJ>
+<stavTuz>35219.0</stavTuz>
+<stavMen>35219.0</stavMen>
+<datPosl>2026-11-26</datPosl>
 <pocatMJ>66.0</pocatMJ>
 <pocatTuz>46489.08</pocatTuz>
 <pocatMen>46489.08</pocatMen>
@@ -1764,8 +1770,8 @@
 <cenPopisC/>
 <cenPoznam/>
 <pozadavkyMj>0.0</pozadavkyMj>
-<stavMjSPozadavky>51.0</stavMjSPozadavky>
-<dostupMj>51.0</dostupMj>
+<stavMjSPozadavky>50.0</stavMjSPozadavky>
+<dostupMj>50.0</dostupMj>
 <ucetObdobi evidencePath="ucetni-obdobi" showAs="2026" ref="/v2/c/tradehunters__s_r_o_1/ucetni-obdobi/4.xml">
 <ucetni-obdobi>
 <id>ws:38f7216a-9fd4-4847-8d5c-1f951c1d63fd:4</id>
@@ -1876,6 +1882,7 @@
 <techParam/>
 <dodaciLhuta/>
 <prodejKasa>true</prodejKasa>
+<eetTypPlatbyK/>
 <kodGenerated>false</kodGenerated>
 <createdDate>2025-06-21T06:30:05.377+02:00</createdDate>
 <skupZboz evidencePath="skupina-zbozi" showAs="ZBOŽÍ: Zboží" ref="/v2/c/tradehunters__s_r_o_1/skupina-zbozi/1.xml">code:ZBOŽÍ</skupZboz>
@@ -2245,6 +2252,7 @@
 <techParam/>
 <dodaciLhuta/>
 <prodejKasa>true</prodejKasa>
+<eetTypPlatbyK/>
 <kodGenerated>false</kodGenerated>
 <createdDate>2025-06-21T06:30:05.375+02:00</createdDate>
 <skupZboz evidencePath="skupina-zbozi" showAs="ZBOŽÍ: Zboží" ref="/v2/c/tradehunters__s_r_o_1/skupina-zbozi/1.xml">code:ZBOŽÍ</skupZboz>
@@ -2614,6 +2622,7 @@
 <techParam/>
 <dodaciLhuta/>
 <prodejKasa>true</prodejKasa>
+<eetTypPlatbyK/>
 <kodGenerated>false</kodGenerated>
 <createdDate>2025-06-21T06:30:05.376+02:00</createdDate>
 <skupZboz evidencePath="skupina-zbozi" showAs="ZBOŽÍ: Zboží" ref="/v2/c/tradehunters__s_r_o_1/skupina-zbozi/1.xml">code:ZBOŽÍ</skupZboz>
@@ -2983,6 +2992,7 @@
 <techParam/>
 <dodaciLhuta/>
 <prodejKasa>true</prodejKasa>
+<eetTypPlatbyK/>
 <kodGenerated>false</kodGenerated>
 <createdDate>2025-06-21T06:30:05.366+02:00</createdDate>
 <skupZboz evidencePath="skupina-zbozi" showAs="ZBOŽÍ: Zboží" ref="/v2/c/tradehunters__s_r_o_1/skupina-zbozi/1.xml">code:ZBOŽÍ</skupZboz>
@@ -3352,6 +3362,7 @@
 <techParam/>
 <dodaciLhuta/>
 <prodejKasa>true</prodejKasa>
+<eetTypPlatbyK/>
 <kodGenerated>false</kodGenerated>
 <createdDate>2025-06-21T06:30:05.370+02:00</createdDate>
 <skupZboz evidencePath="skupina-zbozi" showAs="ZBOŽÍ: Zboží" ref="/v2/c/tradehunters__s_r_o_1/skupina-zbozi/1.xml">code:ZBOŽÍ</skupZboz>
@@ -3721,6 +3732,7 @@
 <techParam/>
 <dodaciLhuta/>
 <prodejKasa>true</prodejKasa>
+<eetTypPlatbyK/>
 <kodGenerated>false</kodGenerated>
 <createdDate>2025-06-21T06:30:05.371+02:00</createdDate>
 <skupZboz evidencePath="skupina-zbozi" showAs="ZBOŽÍ: Zboží" ref="/v2/c/tradehunters__s_r_o_1/skupina-zbozi/1.xml">code:ZBOŽÍ</skupZboz>
