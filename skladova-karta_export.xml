@@ -2845,13 +2845,13 @@
 </skladova-karta>
 <skladova-karta>
 <id>ws:38f7216a-9fd4-4847-8d5c-1f951c1d63fd:103110</id>
-<lastUpdate>2026-11-24T06:32:56.546+01:00</lastUpdate>
+<lastUpdate>2026-12-02T06:21:12.665+01:00</lastUpdate>
 <prumCenaTuz>690.9</prumCenaTuz>
 <prumCenaMen>690.9</prumCenaMen>
-<stavMJ>16.0</stavMJ>
-<stavTuz>11054.4</stavTuz>
-<stavMen>11054.4</stavMen>
-<datPosl>2026-11-24</datPosl>
+<stavMJ>14.0</stavMJ>
+<stavTuz>9672.6</stavTuz>
+<stavMen>9672.6</stavMen>
+<datPosl>2026-12-02</datPosl>
 <pocatMJ>67.0</pocatMJ>
 <pocatTuz>46290.3</pocatTuz>
 <pocatMen>46290.3</pocatMen>
@@ -2879,8 +2879,8 @@
 <cenPopisC/>
 <cenPoznam/>
 <pozadavkyMj>0.0</pozadavkyMj>
-<stavMjSPozadavky>16.0</stavMjSPozadavky>
-<dostupMj>16.0</dostupMj>
+<stavMjSPozadavky>14.0</stavMjSPozadavky>
+<dostupMj>14.0</dostupMj>
 <ucetObdobi evidencePath="ucetni-obdobi" showAs="2026" ref="/v2/c/tradehunters__s_r_o_1/ucetni-obdobi/4.xml">
 <ucetni-obdobi>
 <id>ws:38f7216a-9fd4-4847-8d5c-1f951c1d63fd:4</id>
