@@ -625,13 +625,13 @@
 </skladova-karta>
 <skladova-karta>
 <id>ws:38f7216a-9fd4-4847-8d5c-1f951c1d63fd:103101</id>
-<lastUpdate>2026-11-23T11:51:57.417+01:00</lastUpdate>
+<lastUpdate>2026-12-03T06:31:02.883+01:00</lastUpdate>
 <prumCenaTuz>625.1</prumCenaTuz>
 <prumCenaMen>625.1</prumCenaMen>
-<stavMJ>106.0</stavMJ>
-<stavTuz>66260.6</stavTuz>
-<stavMen>66260.6</stavMen>
-<datPosl>2026-11-23</datPosl>
+<stavMJ>105.0</stavMJ>
+<stavTuz>65635.5</stavTuz>
+<stavMen>65635.5</stavMen>
+<datPosl>2026-12-03</datPosl>
 <pocatMJ>0.0</pocatMJ>
 <pocatTuz>0.0</pocatTuz>
 <pocatMen>0.0</pocatMen>
@@ -659,8 +659,8 @@
 <cenPopisC/>
 <cenPoznam/>
 <pozadavkyMj>0.0</pozadavkyMj>
-<stavMjSPozadavky>106.0</stavMjSPozadavky>
-<dostupMj>106.0</dostupMj>
+<stavMjSPozadavky>105.0</stavMjSPozadavky>
+<dostupMj>105.0</dostupMj>
 <ucetObdobi evidencePath="ucetni-obdobi" showAs="2026" ref="/v2/c/tradehunters__s_r_o_1/ucetni-obdobi/4.xml">
 <ucetni-obdobi>
 <id>ws:38f7216a-9fd4-4847-8d5c-1f951c1d63fd:4</id>
@@ -1365,13 +1365,13 @@
 </skladova-karta>
 <skladova-karta>
 <id>ws:38f7216a-9fd4-4847-8d5c-1f951c1d63fd:103109</id>
-<lastUpdate>2026-11-23T11:51:57.417+01:00</lastUpdate>
+<lastUpdate>2026-12-03T06:30:58.024+01:00</lastUpdate>
 <prumCenaTuz>658.0</prumCenaTuz>
 <prumCenaMen>658.0</prumCenaMen>
-<stavMJ>73.0</stavMJ>
-<stavTuz>48034.0</stavTuz>
-<stavMen>48034.0</stavMen>
-<datPosl>2026-11-23</datPosl>
+<stavMJ>72.0</stavMJ>
+<stavTuz>47376.0</stavTuz>
+<stavMen>47376.0</stavMen>
+<datPosl>2026-12-03</datPosl>
 <pocatMJ>0.0</pocatMJ>
 <pocatTuz>0.0</pocatTuz>
 <pocatMen>0.0</pocatMen>
@@ -1399,8 +1399,8 @@
 <cenPopisC/>
 <cenPoznam/>
 <pozadavkyMj>0.0</pozadavkyMj>
-<stavMjSPozadavky>73.0</stavMjSPozadavky>
-<dostupMj>73.0</dostupMj>
+<stavMjSPozadavky>72.0</stavMjSPozadavky>
+<dostupMj>72.0</dostupMj>
 <ucetObdobi evidencePath="ucetni-obdobi" showAs="2026" ref="/v2/c/tradehunters__s_r_o_1/ucetni-obdobi/4.xml">
 <ucetni-obdobi>
 <id>ws:38f7216a-9fd4-4847-8d5c-1f951c1d63fd:4</id>
