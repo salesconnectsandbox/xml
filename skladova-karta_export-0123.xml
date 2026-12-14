@@ -6,19 +6,19 @@
 <!--  ID (celé číslo) -  -->
 <id>ws:38f7216a-9fd4-4847-8d5c-1f951c1d63fd:91603</id>
 <!--  Poslední změna (datum a čas) -  -->
-<lastUpdate>2026-12-07T05:59:19.253+01:00</lastUpdate>
+<lastUpdate>2026-12-14T06:05:01.892+01:00</lastUpdate>
 <!--  Průměrná cena [Kč] (desetinné číslo) - počet číslic: 19  -->
 <prumCenaTuz>483.13</prumCenaTuz>
 <!--  Průměrná cena [měna] (desetinné číslo) - počet číslic: 19  -->
 <prumCenaMen>483.13</prumCenaMen>
 <!--  Stav zásob v MJ (desetinné číslo) - počet číslic: 19  -->
-<stavMJ>178.0</stavMJ>
+<stavMJ>160.0</stavMJ>
 <!--  Stav zásob [Kč] (desetinné číslo) - počet číslic: 15  -->
-<stavTuz>85997.14</stavTuz>
+<stavTuz>77300.8</stavTuz>
 <!--  Stav zásob [měna] (desetinné číslo) - počet číslic: 15  -->
-<stavMen>85997.14</stavMen>
+<stavMen>77300.8</stavMen>
 <!--  Datum posl. pohybu (datum) -  -->
-<datPosl>2026-12-07</datPosl>
+<datPosl>2026-12-14</datPosl>
 <!--  Počátek MJ (desetinné číslo) - počet číslic: 19  -->
 <pocatMJ>232.0</pocatMJ>
 <!--  Počátek [Kč] (desetinné číslo) - počet číslic: 15  -->
@@ -74,9 +74,9 @@
 <!--  Požadavky MJ (desetinné číslo) - počet číslic: 19  -->
 <pozadavkyMj>0.0</pozadavkyMj>
 <!--  Stav zásob v MJ s požadavky (desetinné číslo) - počet číslic: 19  -->
-<stavMjSPozadavky>178.0</stavMjSPozadavky>
+<stavMjSPozadavky>160.0</stavMjSPozadavky>
 <!--  Dostupné množství (desetinné číslo) - počet číslic: 19  -->
-<dostupMj>178.0</dostupMj>
+<dostupMj>160.0</dostupMj>
 <!--  Účetní období (objekt) - max. délka: 20  -->
 <ucetObdobi evidencePath="ucetni-obdobi" showAs="2026" ref="/v2/c/tradehunters__s_r_o_1/ucetni-obdobi/4.xml">
 <!--  Účetní období  -->
@@ -996,13 +996,13 @@
 </skladova-karta>
 <skladova-karta>
 <id>ws:38f7216a-9fd4-4847-8d5c-1f951c1d63fd:91601</id>
-<lastUpdate>2026-12-02T10:56:15.448+01:00</lastUpdate>
+<lastUpdate>2026-12-11T09:22:21.181+01:00</lastUpdate>
 <prumCenaTuz>663.75</prumCenaTuz>
 <prumCenaMen>663.75</prumCenaMen>
-<stavMJ>119.0</stavMJ>
-<stavTuz>78986.25</stavTuz>
-<stavMen>78986.25</stavMen>
-<datPosl>2026-12-01</datPosl>
+<stavMJ>116.0</stavMJ>
+<stavTuz>76995.0</stavTuz>
+<stavMen>76995.0</stavMen>
+<datPosl>2026-12-11</datPosl>
 <pocatMJ>139.0</pocatMJ>
 <pocatTuz>92261.25</pocatTuz>
 <pocatMen>92261.25</pocatMen>
@@ -1030,8 +1030,8 @@
 <cenPopisC/>
 <cenPoznam/>
 <pozadavkyMj>0.0</pozadavkyMj>
-<stavMjSPozadavky>119.0</stavMjSPozadavky>
-<dostupMj>119.0</dostupMj>
+<stavMjSPozadavky>116.0</stavMjSPozadavky>
+<dostupMj>116.0</dostupMj>
 <ucetObdobi evidencePath="ucetni-obdobi" showAs="2026" ref="/v2/c/tradehunters__s_r_o_1/ucetni-obdobi/4.xml">
 <ucetni-obdobi>
 <id>ws:38f7216a-9fd4-4847-8d5c-1f951c1d63fd:4</id>
@@ -1366,13 +1366,13 @@
 </skladova-karta>
 <skladova-karta>
 <id>ws:38f7216a-9fd4-4847-8d5c-1f951c1d63fd:91602</id>
-<lastUpdate>2026-12-02T10:50:11.191+01:00</lastUpdate>
+<lastUpdate>2026-12-14T06:04:34.272+01:00</lastUpdate>
 <prumCenaTuz>736.25</prumCenaTuz>
 <prumCenaMen>736.25</prumCenaMen>
-<stavMJ>65.0</stavMJ>
-<stavTuz>47856.25</stavTuz>
-<stavMen>47856.25</stavMen>
-<datPosl>2026-10-12</datPosl>
+<stavMJ>64.0</stavMJ>
+<stavTuz>47120.0</stavTuz>
+<stavMen>47120.0</stavMen>
+<datPosl>2026-12-14</datPosl>
 <pocatMJ>77.0</pocatMJ>
 <pocatTuz>56691.25</pocatTuz>
 <pocatMen>56691.25</pocatMen>
@@ -1400,8 +1400,8 @@
 <cenPopisC/>
 <cenPoznam/>
 <pozadavkyMj>0.0</pozadavkyMj>
-<stavMjSPozadavky>65.0</stavMjSPozadavky>
-<dostupMj>65.0</dostupMj>
+<stavMjSPozadavky>64.0</stavMjSPozadavky>
+<dostupMj>64.0</dostupMj>
 <ucetObdobi evidencePath="ucetni-obdobi" showAs="2026" ref="/v2/c/tradehunters__s_r_o_1/ucetni-obdobi/4.xml">
 <ucetni-obdobi>
 <id>ws:38f7216a-9fd4-4847-8d5c-1f951c1d63fd:4</id>
@@ -2476,13 +2476,13 @@
 </skladova-karta>
 <skladova-karta>
 <id>ws:38f7216a-9fd4-4847-8d5c-1f951c1d63fd:91595</id>
-<lastUpdate>2026-12-02T10:46:37.279+01:00</lastUpdate>
+<lastUpdate>2026-12-11T09:22:16.655+01:00</lastUpdate>
 <prumCenaTuz>874.38</prumCenaTuz>
 <prumCenaMen>874.38</prumCenaMen>
-<stavMJ>4.0</stavMJ>
-<stavTuz>3497.52</stavTuz>
-<stavMen>3497.52</stavMen>
-<datPosl>2026-11-16</datPosl>
+<stavMJ>3.0</stavMJ>
+<stavTuz>2623.14</stavTuz>
+<stavMen>2623.14</stavMen>
+<datPosl>2026-12-11</datPosl>
 <pocatMJ>14.0</pocatMJ>
 <pocatTuz>12241.32</pocatTuz>
 <pocatMen>12241.32</pocatMen>
@@ -2510,8 +2510,8 @@
 <cenPopisC/>
 <cenPoznam/>
 <pozadavkyMj>0.0</pozadavkyMj>
-<stavMjSPozadavky>4.0</stavMjSPozadavky>
-<dostupMj>4.0</dostupMj>
+<stavMjSPozadavky>3.0</stavMjSPozadavky>
+<dostupMj>3.0</dostupMj>
 <ucetObdobi evidencePath="ucetni-obdobi" showAs="2026" ref="/v2/c/tradehunters__s_r_o_1/ucetni-obdobi/4.xml">
 <ucetni-obdobi>
 <id>ws:38f7216a-9fd4-4847-8d5c-1f951c1d63fd:4</id>
